@@ -1,9 +1,17 @@
 # Hi, I'm Hitansh 👋
 
-BCA student learning **Java backend** in public.
+BCA student (VIPS, GGSIPU) learning **Java backend** in public.
 
-**Now:** Core Java → DSA
+## 🔄 Right now
+- Core Java: [current topic]
+- DSA: starting soon
 
-**Next:** SQL → Spring Boot → Docker
+## 🗺️ Roadmap
+Core Java → DSA → SQL → Spring Boot → Docker
 
-📂 Repos: [java-journey](https://github.com/hitansh-arora/java-journey)
+## 📂 Main repo
+[java-journey](link): all my Java practice, day by day
+
+## 📣 Follow the journey
+- X: @hitansharora08
+- LinkedIn: in/hitansh-arora-570293427

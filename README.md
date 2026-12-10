@@ -10,7 +10,7 @@ BCA student (VIPS, GGSIPU) learning **Java backend** in public.
 Core Java → DSA → SQL → Spring Boot → Docker
 
 ## 📂 Main repo
-[java-journey](link): all my Java practice, day by day
+[java-journey](https://github.com/hitansh-arora/java-journey): all my Java practice, day by day
 
 ## 📣 Follow the journey
 - X: @hitansharora08
